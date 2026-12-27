@@ -1,0 +1,21 @@
+# 一行一个软件，格式：分类|软件名|网盘链接
+# 下面是示例，把链接换成您自己的
+网络软件|Balabolka文字转语音|https://pan.baidu.com/s/1TjZANBiyfEWSRAZi1X-lXw?pwd=62is
+网络软件|最新版万磁搜索|https://pan.baidu.com/s/1A9RvxIWm73U4F5M5a4IBdw?pwd=erwb
+网络软件|Hyperdown v1.1.0|https://pan.baidu.com/s/1J5t9UaP7t5LI7-k7TouABQ?pwd=dr22
+网络软件||
+系统工具|示例清理工具|
+应用软件|示例办公软件|
+媒体工具|示例播放器|
+图形图像|示例看图工具|
+系统下载|Win10 21H2 专业版 64位|https://pan.baidu.com/s/1ESYDdoxEkhML1-9IY9Jn8Q?pwd=pn56
+系统下载|Win10 21H2 企业版LTSC 64位(网卡版)|https://pan.baidu.com/s/1T9h7RHKC5wyGuou6XRenNg?pwd=b588
+系统下载|Win10 21H2 企业版LTSC 64位(办公版)|https://pan.baidu.com/s/1wvK7erVhkAO8rEV-nzHl1A?pwd=idj8
+系统下载|Win10 21H2 企业版LTSC 64位(纯净版)|https://pan.baidu.com/s/1suWrZdOB8L3qGUTdXmih0w?pwd=ijv3
+系统下载|Win10 22H2 专业工作站版 64位|https://pan.baidu.com/s/14h3ZUC_FztlbxPhjHwsInw?pwd=8jsw
+系统下载|Win10 22H2 专业版 64位(网卡版)|https://pan.baidu.com/s/1HFQLza-JzRaAX9u7UlEn7A?pwd=nv92
+系统下载|Win10 22H2 专业版 64位(办公版)|https://pan.baidu.com/s/1mYb445ic7ljqgdkMnMj9ZA?pwd=wkvc
+系统下载|Win10 22H2 专业版 64位(纯净版)|https://pan.baidu.com/s/1OJBMfOM4InFquM36hsuCqA?pwd=f78a
+系统下载|Win10 1909 专业版 64位|https://pan.baidu.com/s/16h6rU4zyKYoUshy7gDvMbA?pwd=9rxd
+系统下载|Win7 32位(办公版)|https://pan.baidu.com/s/1j82Uf5JpcqpsHFkO2LeABw?pwd=3ecw
+系统下载|Win7 64位(纯净版)|https://pan.baidu.com/s/1qsrTWnfk9dFZ6wJcrohOLw?pwd=s7up
